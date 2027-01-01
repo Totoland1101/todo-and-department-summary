@@ -1,4 +1,4 @@
-# 7 Solutions front-end challenge
+# To-do list and department summary
 
 Two small TypeScript projects built for a coding challenge.
 
